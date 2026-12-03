@@ -1,0 +1,6 @@
+{
+  "name": "LostLink",
+  "description": "Connecting people behind lost & found belongings in Sri Lanka. A community-oriented, privacy-conscious platform for discovering and returning lost items.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
